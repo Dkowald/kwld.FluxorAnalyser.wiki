@@ -3,7 +3,7 @@ A C# analyser to catch various common mistakes
 when using [Fluxor](https://github.com/mrpmorris/Fluxor/tree/master)
 with attributes.
 
-- [FLX001](Rules-FLX001.md)
+- [FLX001](Rules-FLX001)
   > Blazor component should inherit FluxComponent
 - [FLX101](Rules-FLX101) [FLX102](Rules-FLX102)
   >Feature state should have FeatureStateAttribute,  
